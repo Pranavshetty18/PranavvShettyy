@@ -4,7 +4,7 @@ export interface ProjectItem {
   subtitle: string;
   slotIcon: 'sword' | 'redstone' | 'comparator' | 'potion' | 'book' | 'bow' | 'diamond' | 'shield';
   rarity: 'Common' | 'Rare' | 'Epic' | 'Legendary';
-  category: 'Backend' | 'AI / Neuromorphic' | 'Computer Vision' | 'Deep Learning';
+  category: 'Backend' | 'AI / Neuromorphic' | 'Computer Vision' | 'Deep Learning' | 'Production';
   technologies: string[];
   description: string;
   bulletHighlights: string[];
@@ -76,7 +76,7 @@ export interface ExtracurricularItem {
   id: string;
   title: string;
   role: string;
-  sport: 'Basketball' | 'Track & Field';
+  sport: 'Basketball' | 'Track & Field' | 'Gaming';
   stats: {
     attribute: string;
     boost: string;

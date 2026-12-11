@@ -86,7 +86,7 @@ export const MinecraftResumeModal: React.FC<MinecraftResumeModalProps> = ({ isOp
                   PRANAV SHETTY
                 </h1>
                 <div className="font-semibold text-xs sm:text-sm text-[#8B5A2B] mt-0.5">
-                  Computer Science Undergrad • Backend Developer • Data Science Certified
+                  Aspiring Game Producer • CS Undergrad • Gamer
                 </div>
                 <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-[#4a3b2c] mt-2 font-mono">
                   <span>📧 {HERO_DATA.email}</span>
@@ -101,7 +101,7 @@ export const MinecraftResumeModal: React.FC<MinecraftResumeModalProps> = ({ isOp
                   PROFESSIONAL SUMMARY
                 </h4>
                 <p className="text-xs sm:text-sm text-[#2d241e] font-sans leading-relaxed">
-                  Final-year Computer Science student at PES University specializing in scalable backend architectures, high-concurrency microservices with Java & Spring Boot, and biologically plausible neuromorphic computing research at DRDO-CAIR. National Finalist at Canara Bank SuRaksha Cyber Hackathon 2025.
+                  Final-year Computer Science student at PES University who takes projects from idea to shipped. Planned and delivered a 7-experiment research study at DRDO-CAIR, produced a spec reel end to end, and plays games daily (Valorant Plat 2, Free Fire Heroic). National Finalist at Canara Bank SuRaksha Cyber Hackathon 2025.
                 </p>
               </div>
 

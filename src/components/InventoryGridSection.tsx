@@ -34,6 +34,7 @@ export const InventoryGridSection: React.FC<InventoryGridSectionProps> = ({
       case 'redstone': return '⚡';
       case 'diamond': return '💎';
       case 'shield': return '🛡️';
+      case 'book': return '🎬';
       default: return '📦';
     }
   };
@@ -64,7 +65,7 @@ export const InventoryGridSection: React.FC<InventoryGridSectionProps> = ({
               QUICK HOTBAR SLOTS (CLICK TO INSPECT)
             </span>
             <span className="font-pixel text-[10px] text-[#55FF55]">
-              4 / 4 SLOTS OCCUPIED
+              {PROJECTS.length} / {PROJECTS.length} SLOTS OCCUPIED
             </span>
           </div>
 
@@ -171,7 +172,7 @@ export const InventoryGridSection: React.FC<InventoryGridSectionProps> = ({
 
                 <div className="flex items-center gap-2">
                   <a
-                    href={project.githubUrl}
+                    href={project.liveUrl ?? project.githubUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     onClick={(e) => {
@@ -181,7 +182,7 @@ export const InventoryGridSection: React.FC<InventoryGridSectionProps> = ({
                     className="mc-btn px-2.5 py-1.5 text-[10px] font-pixel flex items-center gap-1.5 text-white hover:text-[#FFFF55]"
                   >
                     <Github size={12} />
-                    <span>GITHUB</span>
+                    <span>{project.liveUrl ? 'WATCH' : 'GITHUB'}</span>
                   </a>
 
                   <button
@@ -312,14 +313,14 @@ export const InventoryGridSection: React.FC<InventoryGridSectionProps> = ({
               </span>
 
               <a
-                href={activeProject.githubUrl}
+                href={activeProject.liveUrl ?? activeProject.githubUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => playClickSound()}
                 className="mc-btn-green px-4 py-2 text-xs font-pixel flex items-center gap-2"
               >
                 <Github size={14} />
-                <span>VIEW ON GITHUB ▶</span>
+                <span>{activeProject.liveUrl ? 'WATCH THE REEL ▶' : 'VIEW ON GITHUB ▶'}</span>
               </a>
             </div>
 

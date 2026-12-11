@@ -2,13 +2,13 @@ import { ProjectItem, QuestItem, SkillCategory, AchievementItem, EducationItem, 
 
 export const HERO_DATA = {
   name: "PRANAV SHETTY",
-  title: "Computer Science Undergrad // Backend Developer // Data Science Certified",
+  title: "Aspiring Game Producer // CS Undergrad // Valorant Plat 2",
   location: "Bengaluru, Karnataka, India",
   email: "pranavshetty1418@gmail.com",
   github: "https://github.com/Pranavshetty18",
   githubUsername: "Pranavshetty18",
-  avatarQuote: "Spawning backend microservices and sinking 3-pointers.",
-  status: "Ready for High-Impact Backend / Distributed Systems & AI Roles",
+  avatarQuote: "Shipping on schedule, then queueing ranked.",
+  status: "Looking for Game Production & Live Ops Internships",
   level: 26,
   totalXp: 18500,
   hearts: 10,
@@ -18,15 +18,15 @@ export const HERO_DATA = {
 
 export const PLAYER_STATS = {
   attributes: [
-    { name: "Backend Architecture", value: 94, color: "#55FF55", icon: "server" },
-    { name: "DSA & Problem Solving", value: 90, color: "#55FFFF", icon: "brain" },
-    { name: "Neuromorphic AI & ML", value: 86, color: "#FFAA00", icon: "sparkles" },
-    { name: "System Design & APIs", value: 89, color: "#FF5555", icon: "cpu" },
-    { name: "Database & Query Tuning", value: 88, color: "#AA00AA", icon: "database" },
+    { name: "Planning & Shipping", value: 92, color: "#55FF55", icon: "server" },
+    { name: "Player Empathy", value: 90, color: "#55FFFF", icon: "brain" },
+    { name: "Team Comms & Facilitation", value: 89, color: "#FFAA00", icon: "sparkles" },
+    { name: "Technical Fluency", value: 88, color: "#FF5555", icon: "cpu" },
+    { name: "Feedback & Iteration", value: 90, color: "#AA00AA", icon: "database" },
   ],
-  bio: "Final year Computer Science student at PES University with high proficiency in Java, Spring Boot, microservices architecture, and neuromorphic computing research at DRDO-CAIR. Passionate about architecting scalable distributed backends and exploring biologically inspired spiking neural networks.",
+  bio: "Final-year Computer Science student at PES University who takes projects from idea to shipped: planning the work, breaking it into milestones, keeping people in sync and iterating on feedback. Planned and delivered a 7-experiment research study at DRDO-CAIR, produced a spec reel end to end, and plays games every day (Valorant Plat 2, Free Fire Heroic, plus Zynga Poker and Words With Friends). Technical enough to talk scope with engineers, player-focused enough to argue for the person holding the phone.",
   equippedGear: [
-    { slot: "Helmet", item: "Crown of Algorithmic Rigor", tier: "Netherite", perk: "+25% Time Complexity Optimization" },
+    { slot: "Helmet", item: "Producer's Roadmap Crown", tier: "Netherite", perk: "+25% Milestones Hit On Time" },
     { slot: "Chestplate", item: "Spring Boot Enterprise Armor", tier: "Diamond", perk: "Protection IV vs Concurrency Race Conditions" },
     { slot: "Leggings", item: "PostgreSQL Indexed Greaves", tier: "Diamond", perk: "-60% Query Latency & Zero Table Locks" },
     { slot: "Boots", item: "Track & Field Sprint Cleats", tier: "Gold", perk: "Swiftness III & Sub-100ms API Response Time" },
@@ -102,6 +102,27 @@ export const QUESTS: QuestItem[] = [
 ];
 
 export const PROJECTS: ProjectItem[] = [
+  {
+    id: "poiroscope-spec-reel",
+    title: "Poiroscope Spec Reel",
+    subtitle: "End-to-End Production for Poiro",
+    slotIcon: "book",
+    rarity: "Legendary",
+    category: "Production",
+    technologies: ["Brand Research", "Scripting", "CapCut", "Premiere Pro", "Sound Design", "Feedback Loops"],
+    description: "A 28-second 9:16 spec reel produced solo from brief to final cut: research, script, capture, edit and iteration.",
+    bulletHighlights: [
+      "Researched the brand's latest LinkedIn and X posts to set the brief and the message to push.",
+      "Wrote a hook-first script: pain point in 3 seconds, then problem, live demo, proof and call to action.",
+      "Captured live product footage and cut a phone-frame demo with zooms, captions and sound design.",
+      "Shipped 4 versions in one session by turning feedback on colour, realism and footage into prioritised changes."
+    ],
+    metrics: "4 iterations shipped in one session",
+    githubUrl: "https://github.com/Pranavshetty18",
+    liveUrl: "https://drive.google.com/file/d/1Fy4AiEHad6f6Y6VeLY8_UzgMBRuLRKfn/view?usp=sharing",
+    architectureDetails: "Brief -> script -> capture -> edit -> feedback -> ship: the same loop a producer runs with art and design.",
+    enchantments: ["Efficiency V (Fast Iteration)", "Mending (Feedback Driven)"]
+  },
   {
     id: "digital-lending-marketplace",
     title: "Digital Lending Marketplace",
@@ -325,6 +346,24 @@ export const EDUCATION_DATA: EducationItem[] = [
 ];
 
 export const EXTRACURRICULAR: ExtracurricularItem[] = [
+  {
+    id: "gamer",
+    title: "Gamer, Team Captain & Game Jammer",
+    role: "Valorant Plat 2 // Free Fire Heroic",
+    sport: "Gaming",
+    stats: [
+      { attribute: "Valorant", boost: "Platinum 2" },
+      { attribute: "Free Fire", boost: "Heroic" },
+      { attribute: "Playtime", boost: "~20 hrs / week" },
+    ],
+    description: "Plays every day and pays attention to how games are run: events, progression, reward loops, patch notes and how live updates change player behaviour. Zynga titles played: Zynga Poker, Words With Friends, CSR Racing, Golf Rival and Star Wars: Hunters.",
+    achievements: [
+      "Captained a gaming team and organised a tournament: schedules, rosters, rules and comms between players.",
+      "Took part in a game jam, building a playable prototype with a team against the deadline.",
+      "Breaks down live-ops events and reward loops in mobile games for fun."
+    ],
+    badgeColor: "#55FFFF"
+  },
   {
     id: "basketball-athlete",
     title: "Basketball Athlete (Point Guard / Playmaker)",
