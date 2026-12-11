@@ -54,7 +54,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
               {/* Title with authentic 3D Minecraft typography */}
               <div>
                 <div className="inline-block bg-[#5D8B3B] text-white px-2 py-0.5 text-[9px] font-pixel border border-black mb-2 shadow">
-                  PLAYER 1: BACKEND SPECIALIST
+                  PLAYER 1: GAME PRODUCER IN TRAINING
                 </div>
                 
                 <h1 className="font-pixel text-2xl sm:text-4xl md:text-5xl text-[#FFFFFF] tracking-tight leading-tight drop-shadow-[4px_4px_0px_#000000]">
@@ -64,14 +64,14 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 {/* Secondary pixel subtitle line */}
                 <div className="mt-3 py-1 px-2.5 bg-[#2a2a2b] border-l-4 border-[#55FF55] inline-block">
                   <p className="font-pixel text-[11px] sm:text-xs text-[#55FFFF] tracking-wide leading-relaxed">
-                    Computer Science Undergrad // Backend Developer // Data Science Certified
+                    Aspiring Game Producer // CS Undergrad // Valorant Plat 2
                   </p>
                 </div>
               </div>
 
               {/* Bio Summary Text (Clean sans-serif for readability as requested) */}
               <p className="text-sm sm:text-base text-[#d1d5db] font-normal leading-relaxed max-w-xl">
-                Engineering high-throughput backend services in <strong className="text-[#55FF55] font-semibold">Java & Spring Boot</strong>, exploring biologically inspired <strong className="text-[#FFAA00] font-semibold">Neuromorphic AI</strong> at <strong className="text-[#55FFFF] font-semibold">DRDO-CAIR</strong>, and sinking clutch 3-pointers on the basketball court.
+                Taking projects from idea to <strong className="text-[#55FF55] font-semibold">shipped</strong>, delivering a research study at <strong className="text-[#55FFFF] font-semibold">DRDO-CAIR</strong>, grinding <strong className="text-[#FFAA00] font-semibold">Valorant Plat 2</strong>, and sinking clutch 3-pointers on the basketball court.
               </p>
 
               {/* Minecraft HUD Stat Badges */}
@@ -79,8 +79,8 @@ export const HeroSection: React.FC<HeroSectionProps> = ({
                 <div className="mc-slot p-2 flex items-center gap-2">
                   <Terminal size={18} className="text-[#55FF55] flex-shrink-0" />
                   <div className="flex flex-col">
-                    <span className="font-pixel text-[8px] text-[#888]">STACK</span>
-                    <span className="font-pixel text-[10px] text-white">Java / Spring</span>
+                    <span className="font-pixel text-[8px] text-[#888]">FOCUS</span>
+                    <span className="font-pixel text-[10px] text-white">Production</span>
                   </div>
                 </div>
 

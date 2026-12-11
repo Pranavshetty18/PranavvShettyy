@@ -5,7 +5,7 @@ import { playClickSound, playBasketballBounceSound, playXpSound } from '../utils
 
 interface SideQuestsSectionProps {
   onScoreXp: (amount: number) => void;
-  onTriggerAchievement: (title: string, desc: string) => void;
+  onTriggerAchievement?: (title: string, desc: string) => void;
 }
 
 export const SideQuestsSection: React.FC<SideQuestsSectionProps> = ({
@@ -20,7 +20,7 @@ export const SideQuestsSection: React.FC<SideQuestsSectionProps> = ({
     }
     playXpSound();
     onScoreXp(30);
-    onTriggerAchievement("Dual-Threat Athlete", `Activated speed buff: ${sideQuest.title}`);
+    onTriggerAchievement?.(sideQuest.sport === 'Gaming' ? "Ranked Up" : "Dual-Threat Athlete", `Activated buff: ${sideQuest.title}`);
   };
 
   return (
@@ -29,13 +29,13 @@ export const SideQuestsSection: React.FC<SideQuestsSectionProps> = ({
       {/* Section Header */}
       <div className="flex flex-col items-center text-center mb-10">
         <div className="inline-flex items-center gap-2 bg-[#8B5A2B] text-[#FFFF55] px-3 py-1 text-xs font-pixel border-2 border-[#57371a] mb-2 shadow">
-          <Activity size={14} className="text-[#55FFFF]" /> ATHLETIC DIVISION
+          <Activity size={14} className="text-[#55FFFF]" /> ATHLETICS & GAMING
         </div>
         <h2 className="font-pixel text-xl sm:text-3xl text-white tracking-wider drop-shadow-[3px_3px_0px_#000]">
           EXTRACURRICULAR // SIDE QUESTS
         </h2>
         <p className="text-xs sm:text-sm text-[#cbd5e1] font-sans mt-2 max-w-xl">
-          Competitive athleticism, court vision, and high-intensity sprint discipline powering resilient engineering stamina.
+          Ranked games, team captaincy, court vision and sprint discipline: the team habits that carry straight into production.
         </p>
       </div>
 
@@ -52,7 +52,7 @@ export const SideQuestsSection: React.FC<SideQuestsSectionProps> = ({
               <div className="flex items-center justify-between border-b-2 border-[#333] pb-4 mb-4">
                 <div className="flex items-center gap-3">
                   <div className="w-12 h-12 bg-[#2d1b0d] border-2 border-[#FFAA00] flex items-center justify-center text-2xl shadow">
-                    {quest.sport === 'Basketball' ? '🏀' : '🏃‍♂️'}
+                    {quest.sport === 'Basketball' ? '🏀' : quest.sport === 'Gaming' ? '🎮' : '🏃‍♂️'}
                   </div>
                   <div>
                     <h3 className="font-pixel text-xs sm:text-sm text-[#FFFF55] group-hover:text-white transition-colors">
@@ -65,7 +65,7 @@ export const SideQuestsSection: React.FC<SideQuestsSectionProps> = ({
                 </div>
 
                 <span className="px-2 py-0.5 bg-[#FFAA00] text-black text-[9px] font-pixel font-bold">
-                  PRO ATHLETE
+                  {quest.sport === 'Gaming' ? 'RANKED PLAYER' : 'PRO ATHLETE'}
                 </span>
               </div>
 
@@ -77,7 +77,7 @@ export const SideQuestsSection: React.FC<SideQuestsSectionProps> = ({
               {/* Attribute Boosts Badges */}
               <div className="mb-4">
                 <span className="font-pixel text-[9px] text-[#FFAA00] tracking-wider block mb-2">
-                  PASSIVE STAT BOOSTS (APPLIED TO DEV):
+                  PASSIVE STAT BOOSTS:
                 </span>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
                   {quest.stats.map((st, idx) => (
@@ -94,7 +94,7 @@ export const SideQuestsSection: React.FC<SideQuestsSectionProps> = ({
               {/* Key Achievements */}
               <div className="space-y-1.5 mb-4">
                 <span className="font-pixel text-[9px] text-[#55FFFF] tracking-wider block">
-                  ATHLETIC HIGHLIGHTS:
+                  HIGHLIGHTS:
                 </span>
                 <ul className="space-y-1">
                   {quest.achievements.map((ach, aIdx) => (
