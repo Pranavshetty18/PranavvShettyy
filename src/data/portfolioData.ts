@@ -35,7 +35,7 @@ export const PLAYER_STATS = {
   ],
   vitalStats: {
     projectsCompleted: "4+ Core",
-    codeLines: "120k+",
+    codeLines: "5",
     bugsSquashed: "420",
     hackathonRounds: "National Finalist",
     serverUptime: "99.99%",
@@ -79,7 +79,7 @@ export const QUESTS: QuestItem[] = [
       "Engineered automated anomaly detection heuristic layers with sub-second alert dispatching.",
       "Presented prototype defense mechanisms before senior banking technology juries."
     ],
-    skillsGained: ["Fintech Security", "Spring Boot", "Microservices", "Kafka Streams", "Real-Time Anomaly Detection"]
+    skillsGained: ["Fintech Security", "Spring Boot", "Microservices", "Real-Time Anomaly Detection"]
   },
   {
     id: "pes-open-source-backend",
@@ -122,26 +122,6 @@ export const PROJECTS: ProjectItem[] = [
     liveUrl: "https://drive.google.com/file/d/1Fy4AiEHad6f6Y6VeLY8_UzgMBRuLRKfn/view?usp=sharing",
     architectureDetails: "Brief -> script -> capture -> edit -> feedback -> ship: the same loop a producer runs with art and design.",
     enchantments: ["Efficiency V (Fast Iteration)", "Mending (Feedback Driven)"]
-  },
-  {
-    id: "digital-lending-marketplace",
-    title: "Digital Lending Marketplace",
-    subtitle: "Enterprise Fintech Loan Engine",
-    slotIcon: "sword",
-    rarity: "Legendary",
-    category: "Backend",
-    technologies: ["Java 21", "Spring Boot", "PostgreSQL", "Docker", "JWT", "Swagger / OpenAPI"],
-    description: "A robust, high-integrity digital lending backend microservice designed for borrower verification, credit scoring calculations, automated loan lifecycle tracking, and repayments.",
-    bulletHighlights: [
-      "Engineered high-concurrency RESTful APIs with Spring Boot and JPA/Hibernate for complete loan origination.",
-      "Architected PostgreSQL relational schemas with strict ACID transactions to prevent double-disbursement anomalies.",
-      "Implemented secure role-based access control (RBAC) via Spring Security and stateless JWT authentication.",
-      "Containerized deployment using multi-stage Docker builds for rapid spin-up and minimal memory footprint."
-    ],
-    metrics: "Sub-50ms API response time, 100% test coverage on calculation engine",
-    githubUrl: "https://github.com/Pranavshetty18",
-    architectureDetails: "Spring Boot 3.x layered MVC architecture + PostgreSQL connection pooling + Dockerized compose runtime.",
-    enchantments: ["Sharpness V (High Performance)", "Unbreaking III (ACID Safety)", "Efficiency IV (Fast Queries)"]
   },
   {
     id: "neuromorphic-research-study",
@@ -301,7 +281,7 @@ export const EDUCATION_DATA: EducationItem[] = [
     degree: "Bachelor of Technology (B.Tech)",
     field: "Computer Science and Engineering",
     period: "2023 – 2027",
-    grade: "CGPA: 6.63 / 10.0",
+    grade: "B.Tech 2027",
     level: 7,
     maxLevel: 8,
     status: "In Progress",

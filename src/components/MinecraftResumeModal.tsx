@@ -116,7 +116,7 @@ export const MinecraftResumeModal: React.FC<MinecraftResumeModalProps> = ({ isOp
                       <strong className="text-[#1a1410]">PES University, Bengaluru</strong> — B.Tech in CSE
                       <div className="text-[#555] text-[11px]">Core CS, Algorithms, OS, Distributed Systems</div>
                     </div>
-                    <span className="font-mono text-[#8B5A2B] font-bold">2023–2027 | CGPA: 6.63</span>
+                    <span className="font-mono text-[#8B5A2B] font-bold">2023–2027</span>
                   </div>
 
                   <div className="flex justify-between items-start">
@@ -172,12 +172,12 @@ export const MinecraftResumeModal: React.FC<MinecraftResumeModalProps> = ({ isOp
                 <div className="space-y-3 text-xs font-sans">
                   <div>
                     <div className="flex justify-between items-baseline font-bold text-[#1a1410]">
-                      <span>Digital Lending Marketplace</span>
-                      <span className="font-mono text-[#8B5A2B]">Java, Spring Boot, PostgreSQL, Docker</span>
+                      <span>Poiroscope Spec Reel</span>
+                      <span className="font-mono text-[#8B5A2B]">Research, Script, Edit</span>
                     </div>
                     <ul className="list-disc list-inside text-[#2d241e] mt-0.5 space-y-0.5">
-                      <li>Engineered high-concurrency RESTful loan origination APIs with ACID transaction safety.</li>
-                      <li>Implemented JWT role-based access control (RBAC) and containerized with Docker.</li>
+                      <li>Produced a 28-sec 9:16 reel end to end, from brand research and script to final cut.</li>
+                      <li>Shipped 4 versions in one session by turning feedback into prioritised changes.</li>
                     </ul>
                   </div>
 

@@ -64,7 +64,7 @@ export const PlayerStatsSection: React.FC<PlayerStatsSectionProps> = ({ onScoreX
               </p>
               <div className="mt-4 pt-3 border-t border-[#888] flex items-center justify-between text-[10px] font-pixel text-[#444]">
                 <span>CAMPUS: PESU BENGALURU</span>
-                <span className="text-[#5D8B3B] font-bold">CGPA: 6.63</span>
+                <span className="text-[#5D8B3B] font-bold">CLASS OF 2027</span>
               </div>
             </div>
 
@@ -89,7 +89,7 @@ export const PlayerStatsSection: React.FC<PlayerStatsSectionProps> = ({ onScoreX
                     {PLAYER_STATS.vitalStats.codeLines}
                   </div>
                   <div className="font-pixel text-[8px] text-[#888] mt-1">
-                    LINES OF CODE
+                    ZYNGA GAMES PLAYED
                   </div>
                 </div>
 
